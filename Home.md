@@ -8,7 +8,7 @@ we will create a game in which a group of robots (with a size of 1-5 robots) has
 
 There are two options for the game-
  One by server is an automatic game.
- Tow by a manual game where the user can move the robot to fruit and get points.
+ Two by a manual game where the user can move the robot to fruit and get points.
 
 
 The project has 6 main packages:
