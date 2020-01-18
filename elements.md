@@ -28,7 +28,8 @@ robot class implements Robot_I- (interface of robot).
 
    update - updates the robots from the list of string that have been sent from the server.
 
-![robot png](https://user-images.githubusercontent.com/57597109/72612789-68f31600-3936-11ea-95fe-e7d494b9e0d1.jpeg)
+![רובוט](https://user-images.githubusercontent.com/58184656/72669398-e94e6f80-3a39-11ea-8335-535b45ae8993.png)
+
 
 **fruit**
 
