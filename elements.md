@@ -6,13 +6,13 @@ robot class implements Robot_I- (interface of robot).
 1.features:
    game_service game - scenario of the game from the server.
 
-   src - 
+   src - the location of the node on which the robot.
 
-   dest -
+   dest - where the robot goes to node.
 
-   id - 
+   id - key of the robot.
 
-   value - 
+   value - how many points he has.
 
    speed - speed of robot variable within the game.
 
@@ -38,7 +38,7 @@ fruit class implements Fruits_I.
 
 1. features:
 
-    value - 
+    value - the points that fruit has.
 
     type - (1, -1) shows if it is a banana or an apple, a banana can be eaten if I go from the node to the low.
 
