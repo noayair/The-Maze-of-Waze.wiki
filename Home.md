@@ -4,7 +4,7 @@ Noa Yair - 313431702
 
 Oriya Kronfeld - 314078585
 
-we will create a game in which a group of robots (with a size of 1-5 robots) has to perform fruit picking tasks on a graph. Given a weighted graph on its sides there is a collection of fruits. We want to place them, and plan their movement in real time so that at the end of the mission (30 or 60 seconds) the total points that all robots collect together will be maximum. The more fruits you eat, the more points you getץ
+we will create a game in which a group of robots (with a size of 1-5 robots) has to perform fruit picking tasks on a graph. Given a weighted graph on its sides there is a collection of fruits. We want to place them, and plan their movement in real time so that at the end of the mission (30 or 60 seconds) the total points that all robots collect together will be maximum. The more fruits you eat, the more points you get.
 
 There are two options for the game-
  One by server is an automatic game.
@@ -26,3 +26,6 @@ How to use them, and the algorithms that run it.
 
 **utils** - Structured classes of Java. (Point3D, Range, StdDrow). We used StdDrow to draw graph on the screen.
 
+
+
+file:///C:/Users/Yair/Desktop/game.png
