@@ -55,7 +55,3 @@ fruit class implements Fruits_I.
    update- updates the fruits from the list of string that have been sent from the server.
 
    fruitEdge- Checking on which edges are the fruits in graph.
-
-![apple](https://user-images.githubusercontent.com/57597109/72613284-c6d42d80-3937-11ea-8875-b1c7ea3fc55d.png)
-
-![banana](https://user-images.githubusercontent.com/57597109/72613286-c76cc400-3937-11ea-83df-982acd19aa88.png)
