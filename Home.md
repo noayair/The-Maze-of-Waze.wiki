@@ -10,6 +10,8 @@ There are two options for the game-
  One by server is an automatic game.
  Two by a manual game where the user can move the robot to fruit and get points.
 
+The user opens the game and chooses a manual game type or automatic game with the server. Then he chooses a level, and the game begins. He also manually selects the location of the robots and then starts playing. Each game has a set time that appears on screen. At the end of the game the user sees the number of points he has received.
+
 
 The project has 6 main packages:
 
