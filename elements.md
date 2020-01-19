@@ -1,6 +1,5 @@
 **robot**  ![רובוט](https://user-images.githubusercontent.com/58184656/72669418-2155b280-3a3a-11ea-9dca-3fff7f176acc.png)
 
-robot class implements Robot_I- (interface of robot).
 
  **The class have:**
 1.features:
@@ -32,7 +31,6 @@ robot class implements Robot_I- (interface of robot).
 
 **fruit**  ![תפוח](https://user-images.githubusercontent.com/58184656/72669469-9cb76400-3a3a-11ea-927f-8c3c7a2f4a70.png)   ![בננה](https://user-images.githubusercontent.com/58184656/72669476-b5c01500-3a3a-11ea-9083-30c5d7283d11.png)
 
-fruit class implements Fruits_I.
 
 **The class have:**
 
