@@ -35,6 +35,22 @@ How to use them, and the algorithms that run it.
 **utils** - Structured classes of Java. (Point3D, Range, StdDrow). We used StdDrow to draw graph on the screen.
 
 
-![game](https://user-images.githubusercontent.com/58184656/72669345-439b0080-3a39-11ea-9146-32725eb3697e.png)
 
-![1](https://user-images.githubusercontent.com/57597109/72924192-304da500-3d59-11ea-9ab0-da59de9556a0.png)
+In the first stage the user chooses if to connect to the server and thus compare his results with other players-
+
+![1](https://user-images.githubusercontent.com/57597109/72924708-106ab100-3d5a-11ea-9601-bcf57be95bc5.png)
+
+If click yes, he will write his ID. If click no- He will move on to the next level. 
+![2](https://user-images.githubusercontent.com/57597109/72924715-11034780-3d5a-11ea-8276-4d40f3068421.png)
+
+The user has to choose a level where he wants to play between 0-23. (if playing with the server, he will have to choose a level that is open to him.If he has not yet passed the stage he is in, the next stage will not open to him)
+![3](https://user-images.githubusercontent.com/57597109/72924714-11034780-3d5a-11ea-8538-8c9ba3b11295.png)
+
+The user has to choose if to play a manual game or an automatic game.
+![4](https://user-images.githubusercontent.com/57597109/72924711-106ab100-3d5a-11ea-84eb-515a7889fe90.png)
+
+If the user chooses a manual game, he or she must choose which robot to place at the beginning of the game (if there is more than one robot to place them all).
+**Tip** - The user should choose a vertex from which a rib on which a fruit emerges.
+![5](https://user-images.githubusercontent.com/57597109/72924709-106ab100-3d5a-11ea-8173-43fd4c2aac63.png)
+
+![game](https://user-images.githubusercontent.com/58184656/72669345-439b0080-3a39-11ea-9146-32725eb3697e.png)
