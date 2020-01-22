@@ -53,4 +53,5 @@ If the user chooses a manual game, he or she must choose which robot to place at
 **Tip** - The user should choose a vertex from which a rib on which a fruit emerges.
 ![5](https://user-images.githubusercontent.com/57597109/72924709-106ab100-3d5a-11ea-8173-43fd4c2aac63.png)
 
+**THE GAME IS START!!**
 ![game](https://user-images.githubusercontent.com/58184656/72669345-439b0080-3a39-11ea-9146-32725eb3697e.png)
