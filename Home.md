@@ -36,3 +36,5 @@ How to use them, and the algorithms that run it.
 
 
 ![game](https://user-images.githubusercontent.com/58184656/72669345-439b0080-3a39-11ea-9146-32725eb3697e.png)
+
+![1](https://user-images.githubusercontent.com/57597109/72924192-304da500-3d59-11ea-9ab0-da59de9556a0.png)
