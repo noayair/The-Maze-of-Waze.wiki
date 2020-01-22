@@ -4,10 +4,10 @@ The user can create KML files to point locations, we make an option to make that
 
 * **functuon:**
 
-1.**KML_Logger** - creat KML files.
+1. **KML_Logger** - creat KML files.
 
-2.**startKML**- The function brings up the specific KML file start format.
+2. **startKML**- The function brings up the specific KML file start format.
 
-3.**addPlaceMark**- The function gats an update from fruits and Robots and to anyone writes the created time and its location and with that you can see it on the map
+3. **addPlaceMark**- The function gats an update from fruits and Robots and to anyone writes the created time and its location and with that you can see it on the map
 
-4.**endKML**-  The function brings up the specific KML file end format.
+4. **endKML**-  The function brings up the specific KML file end format.
