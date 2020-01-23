@@ -1,5 +1,5 @@
 # The Maze of Waze
-The project written by:
+The project was written by:
 
 Noa Yair
 
