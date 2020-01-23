@@ -6,3 +6,7 @@ this class is responsible for the automatic game, it has one constructor and 4 m
 The robot find for the edges with which the fruit is closest, with the help of shortestPathDist. 
 
 * **run-** Thread that update the graph, the fruits and the robots while the game is running.
+
+The best scores we got with the algorithm:
+
+![best grade](https://user-images.githubusercontent.com/58184656/73014369-b1bd3a00-3e22-11ea-904f-5a4b259f1bcc.png)
